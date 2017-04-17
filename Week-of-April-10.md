@@ -7,3 +7,4 @@ Wednesday: something happened and the CSS like broke again so we're trying to fi
 Thursday: were currently writing the biography and what our project is about for the div boxes on the front page of our project
 
 Friday: we were looking up on google how to make pop up boxes for the log in/ sign up button so you can enter your info to sign in instead of being taken to a new page
+https://www.w3schools.com/howto/howto_js_popup.asp
