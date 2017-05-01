@@ -7,5 +7,6 @@ Wednesday: today were back to trying to figure out how to put in the modal by go
 Thursday: we've given up on trying to do the modal for now and instead are just finding more stuff for CSS and to make our project look nicer.
 
 Friday: we didn't do much today but I'm planning to do more research on the modal on the weekend
-Links from weekend: https://www.w3schools.com/w3css/w3css_modal.asp
+Links from weekend: https://www.w3schools.com/w3css/w3css_modal.asp 
+https://www.webdesignerdepot.com/2012/10/creating-a-modal-window-with-html5-and-css3/
  
